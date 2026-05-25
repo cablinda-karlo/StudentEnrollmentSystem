@@ -1,0 +1,72 @@
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.exe
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.deps.json
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.runtimeconfig.json
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.pdb
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.AssemblyReference.cache
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.DashboardForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.LoginForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.StudentForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.GenerateResource.cache
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.AssemblyInfoInputs.cache
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.AssemblyInfo.cs
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentE.6EFCFC77.Up2Date
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\refint\StudentEnrollmentSystem.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.pdb
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.genruntimeconfig.cache
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\ref\StudentEnrollmentSystem.dll
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.CourseForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.SubjectForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.EnrollmentForm.resources
+C:\Users\cabli\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.EnrollmentRecordsForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.exe
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.deps.json
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.runtimeconfig.json
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\StudentEnrollmentSystem.pdb
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.AssemblyReference.cache
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.CourseForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.DashboardForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.EnrollmentForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.EnrollmentRecordsForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.LoginForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.StudentForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.SubjectForm.resources
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.GenerateResource.cache
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.AssemblyInfoInputs.cache
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.AssemblyInfo.cs
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.csproj.CoreCompileInputs.cache
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentE.6EFCFC77.Up2Date
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\refint\StudentEnrollmentSystem.dll
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.pdb
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\StudentEnrollmentSystem.genruntimeconfig.cache
+C:\Users\Nikko Jay\source\repos\StudentEnrollmentSystem\StudentEnrollmentSystem\obj\Debug\net10.0-windows\ref\StudentEnrollmentSystem.dll
